@@ -1,5 +1,6 @@
 # type:ignore
 
+import utils.session
 from fastapi import FastAPI, HTTPException, Depends
 from pydantic import BaseModel
 from datetime import datetime, timedelta

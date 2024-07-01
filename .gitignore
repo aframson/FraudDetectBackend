@@ -3,3 +3,5 @@ database.csv
 __pycache__
 Random_SMOTE_Forest.joblib
 scaler.joblib
+config.bat
+node_modules
